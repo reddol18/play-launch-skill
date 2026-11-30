@@ -31,9 +31,9 @@
 
 ## 이 스킬로 출시한 앱
 
-<a href="https://play.google.com/store/apps/details?id=io.github.reddol18.wordbook"><img src="assets/wordbook-icon.png" alt="용어먹는하마 아이콘" width="96" height="96" align="left"></a>
+<a href="https://play.google.com/store/apps/details?id=io.github.reddol18.wordbook&amp;utm_source=github&amp;utm_campaign=play_launch_skill_readme"><img src="assets/wordbook-icon.png" alt="용어먹는하마 아이콘" width="96" height="96" align="left"></a>
 
-**[용어먹는하마](https://play.google.com/store/apps/details?id=io.github.reddol18.wordbook)** — Google Play
+**[용어먹는하마](https://play.google.com/store/apps/details?id=io.github.reddol18.wordbook&utm_source=github&utm_campaign=play_launch_skill_readme)** — Google Play
 
 면접에 나오는 IT 용어 424개. 오프라인으로, 잊을 때쯤 다시 물어본다.
 
